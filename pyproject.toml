@@ -1,0 +1,8 @@
+[project]
+name = "ujjwalstore-mcp"
+version = "0.1.0"
+description = "UjjwalStore MCP server for ChatGPT (product images and tools)"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.128.4",
+]
